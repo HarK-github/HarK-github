@@ -22,6 +22,4 @@
 ### GitHub Stats
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Hark-github&theme=dark&hide_border=true&background=0D1117&stroke=8B949E&ring=FFFFFF&fire=FFFFFF&currStreakLabel=C9D1D9" height="150" />
-
-
-[![Holopin Badges](https://holopin.me/hark)](https://holopin.io/@hark)
+ 
